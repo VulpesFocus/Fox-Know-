@@ -199,7 +199,7 @@ function ShowEnde()
         ResultText.textContent = "Schon eine Gute Basic aber Übe weiter!"; 
     }
 
-    if (Calculation >= 70)
+    if (Calculation >= 60)
     {
         ResultText.textContent = "Starkes Ergebniss ein bissel mehr und dann sie die 100% locker drinnen. Weiter so!"; 
     }
